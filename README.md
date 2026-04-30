@@ -88,21 +88,6 @@ El análisis sigue un pipeline típico de ciencia de datos:
 * Interpretabilidad (SHAP, feature importance más profunda)
 * Despliegue como API o dashboard
 
----
-
-## Cómo ejecutar el proyecto
-
-1. Clonar el repositorio
-2. Instalar dependencias:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Ejecutar el notebook:
-
-   ```bash
-   jupyter notebook abandono_laboral.ipynb
-   ```
 
 ---
 
